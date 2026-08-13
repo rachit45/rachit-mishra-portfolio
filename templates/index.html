@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Rachit Mishra | AI/ML Portfolio</title>
+
+    <meta name="description"
+          content="Rachit Mishra - B.Tech CSE AI/ML Student Portfolio">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+    <!-- Favicon -->
+    <link
+        rel="icon"
+        href="{{ url_for('static', filename='images/favicon.png') }}"
+    >
+
+</head>
+
+
+<body>
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <a href="#home" class="logo">
+            RM<span>.</span>
+        </a>
+
+        <nav id="navLinks">
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#skills">Skills</a>
+
+            <a href="#projects">Projects</a>
+
+            <a href="#experience">Experience</a>
+
+            <a href="#education">Education</a>
+
+            <a href="#certifications">Certifications</a>
+
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+        <button
+            class="menu-btn"
+            id="menuBtn"
+            type="button"
+        >
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+<!-- =====================================================
+     HOME
+===================================================== -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-heading">
+            <i class="fas fa-code"></i>
+            HELLO, I'M
+        </div>
+
+
+        <h1>
+            Rachit <span>Mishra</span>
+        </h1>
+
+
+        <h2>
+            Computer Science Student
+            <br>
+            <span>AI / ML Enthusiast</span>
+        </h2>
+
+
+        <p class="hero-description">
+
+            I am a B.Tech CSE - AI/ML student passionate about
+            Artificial Intelligence, Machine Learning, Data Analytics
+            and solving real-world problems using technology.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <!-- AI BUTTON -->
+            <a href="#ai-assistant"
+               class="btn primary">
+
+                <i class="fas fa-robot"></i>
+
+                Ask Me AI Assistant
+
+            </a>
+
+
+            <a href="#contact"
+               class="btn secondary">
+
+                <i class="fas fa-paper-plane"></i>
+
+                Contact Me
+
+            </a>
+
+        </div>
+
+
+        <!-- SOCIAL LINKS -->
+
+        <div class="social-links">
+
+            <a
+                href="https://github.com/rachit45"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="GitHub"
+            >
+                <i class="fab fa-github"></i>
+            </a>
+
+
+            <a
+                href="https://www.linkedin.com/in/rachit-mishra-932753330"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="LinkedIn"
+            >
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+
+
+            <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=rachitmishra385@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Send Email"
+            >
+                <i class="fas fa-envelope"></i>
+            </a>
+
+
+            <a
+                href="tel:+919026275829"
+                title="Call"
+            >
+                <i class="fas fa-phone"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- HERO IMAGE -->
+
+    <div class="hero-visual">
+
+        <div class="hero-image-wrapper">
+
+            <img
+                src="{{ url_for('static', filename='images/profile.jpg') }}"
+                alt="Rachit Mishra"
+                class="profile-image"
+            >
+
+        </div>
+
+
+        <div class="floating-card card-one">
+
+            <i class="fas fa-brain"></i>
+
+            <div>
+                <strong>AI / ML</strong>
+                <span>Focused</span>
+            </div>
+
+        </div>
+
+
+        <div class="floating-card card-two">
+
+            <i class="fas fa-chart-line"></i>
+
+            <div>
+                <strong>Data</strong>
+                <span>Analytics</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section id="about" class="section">
+
+    <div class="section-title">
+
+        <p>GET TO KNOW ME</p>
+
+        <h2>
+            About <span>Me</span>
+        </h2>
+
+    </div>
+
+
+    <div class="about-box">
+
+        <div class="about-top">
+
+            <div>
+
+                <div class="section-label">
+                    <i class="fas fa-user"></i>
+                    WHO I AM
+                </div>
+
+
+                <h3>
+                    Passionate about Technology,
+                    Data & Artificial Intelligence
+                </h3>
+
+
+                <p>
+                    I am a B.Tech Computer Science student
+                    specializing in Artificial Intelligence and
+                    Machine Learning at ITS Engineering College.
+                </p>
+
+
+                <p>
+                    I enjoy solving real-world problems using
+                    Python, Machine Learning, Data Analytics and
+                    modern web technologies.
+                </p>
+
+
+                <p>
+                    I am currently looking for internship or
+                    entry-level opportunities where I can apply
+                    my technical and analytical skills.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-info">
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+
+                <div>
+                    <small>Degree</small>
+                    <strong>B.Tech CSE - AI/ML</strong>
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    <i class="fas fa-calendar"></i>
+                </div>
+
+                <div>
+                    <small>Graduation</small>
+                    <strong>2027</strong>
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    <i class="fas fa-location-dot"></i>
+                </div>
+
+                <div>
+                    <small>Location</small>
+                    <strong>Greater Noida, India</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SKILLS
+===================================================== -->
+
+<section id="skills" class="section">
+
+    <div class="section-title">
+
+        <p>WHAT I WORK WITH</p>
+
+        <h2>
+            Technical <span>Skills</span>
+        </h2>
+
+    </div>
+
+
+    <div class="skills-grid">
+
+
+        <!-- 01 -->
+
+        <div class="skill-card">
+
+            <span class="card-number">01</span>
+
+            <div class="skill-icon">
+                <i class="fas fa-code"></i>
+            </div>
+
+            <h3>Programming</h3>
+
+            <p>
+                Programming and problem solving.
+            </p>
+
+            <div class="tags">
+
+                <span>Python</span>
+                <span>C++</span>
+                <span>SQL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- 02 -->
+
+        <div class="skill-card featured">
+
+            <span class="card-number">02</span>
+
+            <div class="skill-icon">
+                <i class="fas fa-chart-line"></i>
+            </div>
+
+            <h3>Data Analytics</h3>
+
+            <p>
+                Data analysis, preprocessing and
+                business insights.
+            </p>
+
+            <div class="tags">
+
+                <span>Excel</span>
+                <span>Power BI</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- 03 -->
+
+        <div class="skill-card">
+
+            <span class="card-number">03</span>
+
+            <div class="skill-icon">
+                <i class="fas fa-brain"></i>
+            </div>
+
+            <h3>Machine Learning</h3>
+
+            <p>
+                Predictive modelling and machine
+                learning applications.
+            </p>
+
+            <div class="tags">
+
+                <span>Scikit-learn</span>
+                <span>Regression</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- 04 -->
+
+        <div class="skill-card">
+
+            <span class="card-number">04</span>
+
+            <div class="skill-icon">
+                <i class="fas fa-database"></i>
+            </div>
+
+            <h3>Database</h3>
+
+            <p>
+                Database management and SQL queries.
+            </p>
+
+            <div class="tags">
+
+                <span>MySQL</span>
+                <span>SQL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- 05 -->
+
+        <div class="skill-card">
+
+            <span class="card-number">05</span>
+
+            <div class="skill-icon">
+                <i class="fas fa-globe"></i>
+            </div>
+
+            <h3>Web Development</h3>
+
+            <p>
+                Responsive interfaces and Python based
+                web applications.
+            </p>
+
+            <div class="tags">
+
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Flask</span>
+                <span>Streamlit</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- 06 -->
+
+        <div class="skill-card">
+
+            <span class="card-number">06</span>
+
+            <div class="skill-icon">
+                <i class="fas fa-toolbox"></i>
+            </div>
+
+            <h3>Development Tools</h3>
+
+            <p>
+                Development, version control and
+                data science tools.
+            </p>
+
+            <div class="tags">
+
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Jupyter</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- TECHNOLOGIES -->
+
+    <div class="technology-box">
+
+        <h3>Technologies I Use</h3>
+
+
+        <div class="technology-grid">
+
+            <div class="technology">
+                <i class="fab fa-python"></i>
+                <span>Python</span>
+            </div>
+
+            <div class="technology">
+                <span class="cpp-logo">C++</span>
+                <span>C++</span>
+            </div>
+
+            <div class="technology">
+                <i class="fab fa-html5"></i>
+                <span>HTML</span>
+            </div>
+
+            <div class="technology">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS</span>
+            </div>
+
+            <div class="technology">
+                <i class="fas fa-database"></i>
+                <span>MySQL</span>
+            </div>
+
+            <div class="technology">
+                <i class="fab fa-git-alt"></i>
+                <span>Git</span>
+            </div>
+
+            <div class="technology">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+            </div>
+
+            <div class="technology">
+                <i class="fas fa-table"></i>
+                <span>Pandas</span>
+            </div>
+
+            <div class="technology">
+                <i class="fas fa-calculator"></i>
+                <span>NumPy</span>
+            </div>
+
+            <div class="technology">
+                <i class="fas fa-code"></i>
+                <span>VS Code</span>
+            </div>
+
+            <div class="technology">
+                <i class="fas fa-flask"></i>
+                <span>Flask</span>
+            </div>
+
+        </div>
+
+
+        <div class="strengths">
+
+            <h3>Core Strengths</h3>
+
+            <div class="strength-list">
+
+                <span>
+                    <i class="fas fa-lightbulb"></i>
+                    Problem Solving
+                </span>
+
+                <span>
+                    <i class="fas fa-bolt"></i>
+                    Quick Learner
+                </span>
+
+                <span>
+                    <i class="fas fa-users"></i>
+                    Teamwork
+                </span>
+
+                <span>
+                    <i class="fas fa-comments"></i>
+                    Communication
+                </span>
+
+                <span>
+                    <i class="fas fa-chart-pie"></i>
+                    Analytical Thinking
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROJECTS
+===================================================== -->
+
+<section id="projects" class="section">
+
+    <div class="section-title">
+
+        <p>WHAT I HAVE BUILT</p>
+
+        <h2>
+            My <span>Projects</span>
+        </h2>
+
+    </div>
+
+
+    <div class="projects-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/customer churn Analysis.png') }}"
+                    alt="Customer Churn Analysis"
+                >
+
+            </div>
+
+
+            <div class="project-body">
+
+                <div class="project-number">
+                    01
+                </div>
+
+                <span class="project-type">
+                    MACHINE LEARNING
+                </span>
+
+
+                <h3>
+                    Customer Churn Analysis
+                </h3>
+
+
+                <p>
+                    Analysed customer data and built a
+                    Machine Learning model to predict
+                    customer churn and generate retention
+                    insights.
+                </p>
+
+
+                <div class="tags">
+
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Machine Learning</span>
+                    <span>Scikit-learn</span>
+
+                </div>
+
+
+                <div class="project-footer">
+
+                    <span>
+                        <i class="fas fa-chart-line"></i>
+                        Data Analysis
+                    </span>
+
+                    <a
+                        href="https://github.com/rachit45"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- PROJECT 2 -->
+
+        <article class="project-card featured">
+
+            <div class="project-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/house-prediction.png') }}"
+                    alt="House Price Prediction"
+                >
+
+            </div>
+
+
+            <div class="project-body">
+
+                <div class="project-number">
+                    02
+                </div>
+
+                <span class="project-type">
+                    MACHINE LEARNING
+                </span>
+
+
+                <h3>
+                    House Price Prediction
+                </h3>
+
+
+                <p>
+                    Built a Machine Learning model using
+                    Python and Scikit-learn to predict
+                    house prices. Performed preprocessing,
+                    regression, training and evaluation.
+                </p>
+
+
+                <div class="tags">
+
+                    <span>Python</span>
+                    <span>Scikit-learn</span>
+                    <span>Regression</span>
+                    <span>Streamlit</span>
+
+                </div>
+
+
+                <div class="project-footer">
+
+                    <span>
+                        <i class="fas fa-house"></i>
+                        Prediction
+                    </span>
+
+                    <a
+                        href="https://github.com/rachit45"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- PROJECT 3 -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/mindwell.png') }}"
+                    alt="Mental Health Prediction"
+                >
+
+            </div>
+
+
+            <div class="project-body">
+
+                <div class="project-number">
+                    03
+                </div>
+
+                <span class="project-type">
+                    AI / MACHINE LEARNING
+                </span>
+
+
+                <h3>
+                    Mental Health Prediction
+                </h3>
+
+
+                <p>
+                    Built a Machine Learning project to
+                    analyse survey and lifestyle data and
+                    predict mental wellness related outcomes.
+                </p>
+
+
+                <div class="tags">
+
+                    <span>Python</span>
+                    <span>Machine Learning</span>
+                    <span>Scikit-learn</span>
+                    <span>Data Analysis</span>
+
+                </div>
+
+
+                <div class="project-footer">
+
+                    <span>
+                        <i class="fas fa-brain"></i>
+                        MindWell AI
+                    </span>
+
+                    <a
+                        href="https://github.com/rachit45"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     EXPERIENCE
+===================================================== -->
+
+<section id="experience" class="section">
+
+    <div class="section-title">
+
+        <p>MY PROFESSIONAL JOURNEY</p>
+
+        <h2>
+            Work <span>Experience</span>
+        </h2>
+
+    </div>
+
+
+    <div class="experience-card">
+
+        <div class="experience-icon">
+
+            <i class="fas fa-briefcase"></i>
+
+        </div>
+
+
+        <div class="experience-content">
+
+            <span class="experience-date">
+                MAY 2025 - JUNE 2026
+            </span>
+
+
+            <h3>
+                Direct Pay 4U
+            </h3>
+
+
+            <h4>
+                Chat Support & Data Management
+            </h4>
+
+
+            <p>
+                Delivered customer support through chat,
+                enhancing communication and problem-solving
+                skills.
+            </p>
+
+
+            <p>
+                Managed and maintained company data using
+                Microsoft Excel and Google Sheets, ensuring
+                data accuracy, organization and efficient
+                record management.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     EDUCATION
+===================================================== -->
+
+<section id="education" class="section">
+
+    <div class="section-title">
+
+        <p>MY ACADEMIC JOURNEY</p>
+
+        <h2>Education</h2>
+
+    </div>
+
+
+    <div class="education-grid">
+
+
+        <div class="education-card">
+
+            <i class="fas fa-graduation-cap"></i>
+
+            <span>2023 - 2027</span>
+
+            <h3>
+                B.Tech CSE - AI/ML
+            </h3>
+
+            <h4>
+                ITS Engineering College
+            </h4>
+
+            <p>
+                CGPA: 6.8
+            </p>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <i class="fas fa-school"></i>
+
+            <span>Class XII</span>
+
+            <h3>
+                Smt. C.P.S.V.M. Inter College
+            </h3>
+
+            <p>
+                Percentage: 75.4%
+            </p>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <i class="fas fa-school"></i>
+
+            <span>Class X</span>
+
+            <h3>
+                Smt. C.P.S.V.M. Inter College
+            </h3>
+
+            <p>
+                Percentage: 85.16%
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CERTIFICATIONS
+===================================================== -->
+
+<section id="certifications" class="section">
+
+    <div class="section-title">
+
+        <p>LEARNING & ACHIEVEMENTS</p>
+
+        <h2>Certifications</h2>
+
+    </div>
+
+
+    <div class="cert-grid">
+
+
+        <div class="cert-card">
+
+            <i class="fas fa-brain"></i>
+
+            <h3>
+                Getting Started with
+                Artificial Intelligence
+            </h3>
+
+            <p>
+                IBM SkillBuild — July 2026
+            </p>
+
+        </div>
+
+
+        <div class="cert-card">
+
+            <i class="fab fa-aws"></i>
+
+            <h3>
+                AWS Cloud Certification
+            </h3>
+
+            <p>
+                Amazon Web Services
+            </p>
+
+        </div>
+
+
+        <div class="cert-card">
+
+            <i class="fas fa-code"></i>
+
+            <h3>
+                DSA with Python
+            </h3>
+
+            <p>
+                Infosys Certified Training
+            </p>
+
+        </div>
+
+
+        <div class="cert-card">
+
+            <i class="fas fa-trophy"></i>
+
+            <h3>
+                Smart India Hackathon 2024
+            </h3>
+
+            <p>
+                Participation
+            </p>
+
+        </div>
+
+
+        <div class="cert-card">
+
+            <i class="fas fa-certificate"></i>
+
+            <h3>
+                IEEE Certificate
+            </h3>
+
+            <p>
+                Technical Activity
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     AI ASSISTANT
+===================================================== -->
+
+<section id="ai-assistant" class="section ai-section">
+
+    <div class="section-title">
+
+        <p>ASK ABOUT ME</p>
+
+        <h2>
+            AI <span>Assistant</span>
+        </h2>
+
+    </div>
+
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+
+            <div class="chat-icon">
+
+                <i class="fas fa-robot"></i>
+
+            </div>
+
+            <div>
+
+                <h3>
+                    Rachit's AI Assistant
+                </h3>
+
+                <span>
+                    Ask me about skills, projects or experience
+                </span>
+
+            </div>
+
+            <div class="online-dot"></div>
+
+        </div>
+
+
+        <div
+            id="chatMessages"
+            class="chat-messages"
+        >
+
+            <div class="message bot-message">
+
+                <div class="message-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+
+                <div class="message-content">
+
+                    Hi! 👋 I'm Rachit's AI Portfolio
+                    Assistant.
+
+                    <br><br>
+
+                    Ask me about his projects,
+                    skills, education, experience
+                    or certifications.
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="quick-questions">
+
+            <button
+                type="button"
+                data-question="Tell me about Rachit's projects"
+            >
+                Projects
+            </button>
+
+            <button
+                type="button"
+                data-question="What are Rachit's technical skills?"
+            >
+                Skills
+            </button>
+
+            <button
+                type="button"
+                data-question="Tell me about Rachit's education"
+            >
+                Education
+            </button>
+
+            <button
+                type="button"
+                data-question="Tell me about Rachit's experience"
+            >
+                Experience
+            </button>
+
+        </div>
+
+
+        <form id="chatForm" class="chat-input-area">
+
+            <input
+                type="text"
+                id="chatInput"
+                placeholder="Ask me anything..."
+                autocomplete="off"
+            >
+
+            <button
+                type="submit"
+                id="sendButton"
+            >
+
+                <i class="fas fa-paper-plane"></i>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section id="contact" class="section">
+
+    <div class="section-title">
+
+        <p>LET'S CONNECT</p>
+
+        <h2>
+            Get In <span>Touch</span>
+        </h2>
+
+        <p class="contact-intro">
+            I am open to internship and entry-level
+            opportunities. Let's connect and build
+            something meaningful together.
+        </p>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+
+        <!-- EMAIL -->
+
+        <a
+            class="contact-card"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=rachitmishra385@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <i class="fas fa-envelope"></i>
+
+            <h3>Email</h3>
+
+            <p>
+                rachitmishra385@gmail.com
+            </p>
+
+        </a>
+
+
+        <!-- PHONE -->
+
+        <a
+            class="contact-card"
+            href="tel:+919026275829"
+        >
+
+            <i class="fas fa-phone"></i>
+
+            <h3>Phone</h3>
+
+            <p>
+                +91 9026275829
+            </p>
+
+        </a>
+
+
+        <!-- LINKEDIN -->
+
+        <a
+            class="contact-card"
+            href="https://www.linkedin.com/in/rachit-mishra-932753330"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <i class="fab fa-linkedin"></i>
+
+            <h3>LinkedIn</h3>
+
+            <p>
+                Connect with me
+            </p>
+
+        </a>
+
+
+        <!-- GITHUB -->
+
+        <a
+            class="contact-card"
+            href="https://github.com/rachit45"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <i class="fab fa-github"></i>
+
+            <h3>GitHub</h3>
+
+            <p>
+                View my repositories
+            </p>
+
+        </a>
+
+    </div>
+
+
+    <div class="contact-cta">
+
+        <h3>
+            Let's build something meaningful together.
+        </h3>
+
+
+        <a
+            class="btn primary"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=rachitmishra385@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <i class="fas fa-paper-plane"></i>
+
+            Contact Me
+
+        </a>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <p>
+        © 2026 Rachit Mishra.
+        Built with Python, Flask & ❤️.
+    </p>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button
+    id="backToTop"
+    title="Back to top"
+>
+
+    <i class="fas fa-arrow-up"></i>
+
+</button>
+
+
+<!-- JavaScript -->
+
+<script
+    src="{{ url_for('static', filename='script.js') }}"
+></script>
+
+
+</body>
+
+</html>
